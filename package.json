@@ -1,0 +1,60 @@
+{
+  "name": "svenson-ai-suggestion",
+  "description": "AI powered suggestions browser extension (LOCAL TESTING ONLY - API keys embedded in build)",
+  "version": "0.0.1",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hopkins385/svenson-browser-plugin-prod"
+  },
+  "keywords": [
+    "browser-extension",
+    "ai",
+    "writing-assistant",
+    "vue",
+    "typescript",
+    "archived"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc && vite build",
+    "do:upgrade": "ncu -u && yarn install",
+    "lint": "eslint --ext .js,.vue,.ts,.tsx ."
+  },
+  "dependencies": {
+    "@headlessui/vue": "^1.7.16",
+    "@vueuse/core": "^10.5.0",
+    "lucide-vue-next": "^0.287.0",
+    "ofetch": "^1.3.3",
+    "pinia": "^2.1.7",
+    "vue": "^3.3.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.6",
+    "@types/webextension-polyfill": "^0.10.4",
+    "@vitejs/plugin-vue": "^4.4.0",
+    "@volar/vue-typescript": "^1.6.5",
+    "@vue/eslint-config-typescript": "^12.0.0",
+    "autoprefixer": "^10.4.16",
+    "eslint": "^8.51.0",
+    "eslint-config-prettier": "^9.0.0",
+    "eslint-plugin-anti-trojan-source": "^1.1.1",
+    "eslint-plugin-json": "^3.1.0",
+    "eslint-plugin-markdown": "^3.0.1",
+    "eslint-plugin-security-node": "^1.1.1",
+    "eslint-plugin-tailwindcss": "^3.13.0",
+    "eslint-plugin-vue": "^9.17.0",
+    "postcss": "^8.4.31",
+    "prettier": "^3.0.3",
+    "tailwindcss": "^3.3.3",
+    "typescript": "^5.2.2",
+    "unplugin-auto-import": "^0.16.6",
+    "vite": "^4.4.11",
+    "vite-plugin-web-extension": "^3.2.0",
+    "vue-eslint-parser": "^9.3.2",
+    "vue-tsc": "^1.8.19",
+    "webextension-polyfill": "^0.10.0"
+  }
+}
